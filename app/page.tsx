@@ -99,7 +99,7 @@ export default function Home() {
           </Magnetic>
           <Magnetic strength={0.25}>
             <a
-              href="https://drive.google.com/file/d/1eT64LkAudaM5RL5tUsqWZZCkBEvN4V5e/view?usp=sharing"
+              href="https://drive.google.com/file/d/1pSScDP9hq8KfOEA_vt8IRxM5jeQvpupb/view?usp=sharing"
               target="_blank"
               rel="noopener noreferrer"
               className="btn-ghost-terminal"
